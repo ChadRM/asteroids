@@ -5,7 +5,7 @@ from player import Player
 from asteroid import Asteroid
 from asteroidfield import AsteroidField
 import sys
-from shots import Shot
+from shot import Shot
 
 
 def main():
